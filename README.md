@@ -14,6 +14,13 @@ For every file the viewer:
 - compares several files side by side (per-channel delays, changes between files, and dot plots);
 - saves figures (PNG) and spike tables (CSV).
 
+![MEA layout view of a sample recording with detected spikes](docs/mea_layout_spikes.png)
+
+*MEA layout view of `sample_data/Epoch_4us_80V_50khz_ps_warm_green1.mcd`: each panel is one electrode in its position
+on the array, showing all 10 sweeps (gray) and their mean (green) from 99 to 110 ms with the artifact tail removed
+(purple bands: blanked pulse and fitted tail). ▼ marks each channel's first negative spike after the stimulus.
+Electrodes 37 and 77 are noisy channels that the spike detection flags as broken.*
+
 ## Files
 
 | File | What it is |
