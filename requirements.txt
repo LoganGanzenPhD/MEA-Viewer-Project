@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+pandas
+ipywidgets
+ipympl
+h5py

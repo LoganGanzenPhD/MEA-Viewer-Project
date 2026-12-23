@@ -1,0 +1,13 @@
+# MCS Neuroshare library: download it yourself (see README); not redistributed here
+nsMCDLibrary*/
+*.dll
+
+# viewer output (saved PNGs and CSVs)
+mea_results/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/

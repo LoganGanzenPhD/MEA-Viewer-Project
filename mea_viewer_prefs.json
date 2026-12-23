@@ -1,0 +1,17 @@
+{
+ "file_colors": {
+  "Epoch_4us_80V_50khz_ps_warm_green1.mcd": "#18a60c",
+  "Epoch_4us_80V_50khz_ps_warm_green2.mcd": "#18a60c",
+  "Epoch_4us_80V_50khz_ps_warm_ambient0002.mcd": "#8c4404",
+  "Epoch_4us_80V_50khz_ps_cold0002.mcd": "#0c7291",
+  "Epoch_4us_50V_50khz_ps_cold.mcd": "#e87ba4",
+  "Epoch_4us_80V_50khz_ps_warm_uv1.mcd": "#8d3cde"
+ },
+ "compare_order": [
+  "Epoch_4us_80V_50khz_ps_warm_green1.mcd",
+  "Epoch_4us_80V_50khz_ps_warm_uv1.mcd",
+  "Epoch_4us_80V_50khz_ps_warm_green2.mcd"
+ ],
+ "dot_lines": true,
+ "artifact_cleanup": true
+}

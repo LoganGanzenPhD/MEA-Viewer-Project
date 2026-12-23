@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# MEA recordings are binary
+*.mcd binary
+*.h5 binary
